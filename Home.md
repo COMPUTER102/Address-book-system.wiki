@@ -1,5 +1,7 @@
 # Welcome to the Address-book-system wiki!
 
-***
+<!--***-->
 
-Version: Dev-v100
+Development version: Dev-v100
+Alpha version: None
+Beta version: None
