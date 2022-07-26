@@ -1,0 +1,4 @@
+# The meaning of the version prefix
+* Dev-vxxx(Development Version) - The number after v indicates the number of uploads.(starting with v100) 
+* Alpha-vx.x.x/Beta-vx.x.x(Alpha/beta version) - The number after v is three segments. Version update rules: The next version of 1.00.99 is 1.01.00, and the next version of 1.99.99 is 2.00.00. The alpha version is modified to become the beta version, and the number after v remains unchanged.(starting with v1.00.00)
+* Release-vx.x.x(Release version) - Version update rules: Consistent with alpha/beta version.The beta version is modified to become the release version, and the number after v remains unchanged.(starting with v1.00.00)
