@@ -2,6 +2,6 @@
 
 <!--***-->
 
-Development version: Dev-v100
-Alpha version: None
-Beta version: None
+* Development version: Dev-v100
+* Alpha version: None
+* Beta version: None
